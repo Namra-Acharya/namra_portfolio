@@ -1,11 +1,11 @@
 {
   "name": "namra-portfolio",
-  "version": "3.0.0",
-  "description": "Namra Acharya, portfolio. A static site with Blender-rendered models, HTML, CSS and plain JavaScript.",
+  "version": "2.0.0",
+  "description": "Namra Acharya — Machine Learning Engineer | Neural Signal Processing | Brain-Computer Interfaces. Static portfolio built with HTML5, CSS3, and vanilla JavaScript.",
   "private": true,
   "scripts": {
     "serve": "python -m http.server 3000"
   },
-  "keywords": ["portfolio", "machine-learning", "data-science", "blender", "static-site"],
+  "keywords": ["portfolio", "machine-learning", "bci", "eeg", "neural-signal-processing", "static-site"],
   "license": "MIT"
 }
